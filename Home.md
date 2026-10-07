@@ -82,7 +82,9 @@ steps about choosing a deposit.
   - **Expect:** a confirmation page and email that say the amount is still due.
 - [ ] **A9. Close the tab and come back.** Press **PayPal**, then close the whole browser tab.
   Using the same browser, open the registration link again.
-  - **Expect:** you're back on the payment page for the same registration. You don't have to
+  - **Expect:** the form says "You've already sent this registration", with **Continue to
+    payment** and **Start a new registration**. Press **Continue to payment**: you're on the
+    payment page for the same registration, showing everything you entered. You don't have to
     fill in the form again.
 - [ ] **A10. Close the tab and walk away.** Press **PayPal**, close the tab, and don't come back.
   - **Expect:** within about 30–60 minutes, a confirmation email arrives saying you're
